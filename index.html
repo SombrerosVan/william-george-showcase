@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>William George — Lyric Tenor, Composer, Songwriter &amp; Voice Instructor</title>
+  <meta name="description" content="William George — North Vancouver classically trained tenor (Metropolitan Opera, Carnegie Hall), Pulitzer-nominated composer, Horse Opera frontman, and voice instructor at VSO School of Music and Deep Cove." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Glassmorphic Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">WILLIAM GEORGE</span>
+        <span class="brand-sub">TENOR · COMPOSER · INSTRUCTOR</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#artist">The Artist</a>
+        <a href="#studio">Vocal Studio</a>
+        <a href="#discography">Discography</a>
+        <a href="#compositions">Compositions</a>
+        <a href="#contact" class="nav-cta">Book a Lesson</a>
+      </nav>
+      <button class="audio-pill" id="headerAudioBtn" aria-label="Play or pause William George live recording">
+        <span class="eq-bars" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+        <span class="audio-pill-label" id="headerAudioLabel">Listen: Met Opera</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 3D Scroll-Driven 4-Chapter Stage Experience -->
+  <section class="hero-scroll-stage" id="top" aria-label="3D Opera Stage Performance Experience">
+    <div class="hero-sticky">
+      <div class="hero-3d-plane" id="hero3dPlane">
+        <canvas id="heroWebGL" class="hero-canvas"></canvas>
+        <canvas id="heroParticles" class="hero-particles" aria-hidden="true"></canvas>
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- 4 Scroll-Choreographed Story Chapters integrated across the video -->
+      <div class="hero-overlays">
+        <!-- Chapter 1: Overture (0% - 20%) -->
+        <div class="hero-act hero-act-1" id="heroAct1">
+          <p class="eyebrow">NORTH VANCOUVER · METROPOLITAN OPERA · CARNEGIE HALL</p>
+          <h1 class="hero-title">William George</h1>
+          <p class="hero-subtitle">Lyric Tenor · Composer · Songwriter · Voice Instructor</p>
+          <div class="scroll-cue">
+            <span class="scroll-cue-line"></span>
+            <span class="scroll-cue-text">SCROLL TO EXPERIENCE THE STAGE</span>
+          </div>
+        </div>
+
+        <!-- Chapter 2: Opera Pedigree Card (25% - 46%) -->
+        <div class="hero-act hero-act-card" id="heroAct2">
+          <div class="stage-glass-panel">
+            <div class="stage-panel-head">
+              <span class="eyebrow">02 · INTERNATIONAL OPERA &amp; CONCERT STAGE</span>
+              <h2>Leading Tenor Across North America, Europe &amp; Asia</h2>
+            </div>
+            <div class="stage-panel-metrics">
+              <div>
+                <strong>Metropolitan Opera</strong>
+                <span>Moved to NYC in 1998 to sing with the Met &amp; co-found New Music New York</span>
+              </div>
+              <div>
+                <strong>NYCO · SF · LA Opera</strong>
+                <span>Leading roles plus recitals at Carnegie Hall &amp; Japan's NHK Television</span>
+              </div>
+              <div>
+                <strong>USC Outstanding Graduate</strong>
+                <span>Master of Music in Voice (Opera), University of Southern California</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 3: Dual-World Philosophy (52% - 72%) -->
+        <div class="hero-act hero-act-card" id="heroAct3">
+          <div class="stage-glass-panel stage-glass-quote">
+            <p class="eyebrow">03 · TWO WORLDS · ONE VOICE</p>
+            <blockquote class="hero-quote">
+              “Healthy technique is the same, whether you are singing classical or pop. It’s how you apply it that is different.”
+            </blockquote>
+            <p class="stage-panel-sub">
+              2005 Pulitzer Prize Nominee (<em>The Virtues</em>) &nbsp;·&nbsp; Co-Founder, Erato Ensemble &nbsp;·&nbsp; Lead Singer-Songwriter, <em>Horse Opera</em>
+            </p>
+          </div>
+        </div>
+
+        <!-- Chapter 4: Finale CTA (78% - 100%) -->
+        <div class="hero-act hero-act-4" id="heroAct4">
+          <p class="eyebrow">04 · DEEP COVE STUDIO &amp; VSO SCHOOL OF MUSIC</p>
+          <h2 class="hero-title-sm">Master Your Voice.<br />Keep Your Authentic Sound.</h2>
+          <div class="hero-actions">
+            <a href="#studio" class="btn btn-gold">Explore Vocal Lessons</a>
+            <button type="button" class="btn btn-ghost" id="heroPlayBtn">
+              <span aria-hidden="true">▶</span> Hear 1996 Met Opera Audition
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vertical 4-Chapter Scroll Progress Rail -->
+      <aside class="hero-rail" aria-label="Stage chapter progress">
+        <div class="rail-step active" data-step="0"><span>01</span><em>OVERTURE</em></div>
+        <div class="rail-step" data-step="1"><span>02</span><em>OPERA</em></div>
+        <div class="rail-track"><div class="rail-fill" id="railFill"></div></div>
+        <div class="rail-step" data-step="2"><span>03</span><em>VOICE</em></div>
+        <div class="rail-step" data-step="3"><span>04</span><em>STUDIO</em></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Prestige Credits Marquee -->
+  <div class="marquee-band" aria-label="Notable Opera Houses and Ensembles">
+    <div class="marquee-track">
+      <span>METROPOLITAN OPERA</span><span class="dot">✦</span>
+      <span>CARNEGIE HALL</span><span class="dot">✦</span>
+      <span>NEW YORK CITY OPERA</span><span class="dot">✦</span>
+      <span>SAN FRANCISCO OPERA</span><span class="dot">✦</span>
+      <span>LOS ANGELES OPERA</span><span class="dot">✦</span>
+      <span>2005 PULITZER PRIZE NOMINEE</span><span class="dot">✦</span>
+      <span>VSO SCHOOL OF MUSIC</span><span class="dot">✦</span>
+      <span>ERATO ENSEMBLE</span><span class="dot">✦</span>
+      <span>HORSE OPERA</span><span class="dot">✦</span>
+      <span>CANADIAN MUSIC CENTRE</span><span class="dot">✦</span>
+      <span>METROPOLITAN OPERA</span><span class="dot">✦</span>
+      <span>CARNEGIE HALL</span><span class="dot">✦</span>
+      <span>NEW YORK CITY OPERA</span><span class="dot">✦</span>
+      <span>SAN FRANCISCO OPERA</span><span class="dot">✦</span>
+      <span>LOS ANGELES OPERA</span><span class="dot">✦</span>
+      <span>2005 PULITZER PRIZE NOMINEE</span><span class="dot">✦</span>
+      <span>VSO SCHOOL OF MUSIC</span><span class="dot">✦</span>
+      <span>ERATO ENSEMBLE</span><span class="dot">✦</span>
+      <span>HORSE OPERA</span><span class="dot">✦</span>
+      <span>CANADIAN MUSIC CENTRE</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- Section 1: The Dual-World Artist -->
+  <section class="section artist-section" id="artist">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">THE ARTIST</p>
+        <h2 class="section-title">Equally at Home in Opera, Contemporary Chamber &amp; Roots-Rock</h2>
+      </div>
+
+      <div class="artist-grid">
+        <div class="artist-copy reveal">
+          <p class="lead-para">
+            Born and raised in California and now based in North Vancouver, <strong>William George</strong> is a classically trained lyric tenor, award-winning composer, and roots-rock singer-songwriter whose career spans the world's premier opera stages and Vancouver's vibrant live music scene.
+          </p>
+          <p>
+            After earning his Master of Music in Voice (Opera) from the <strong>University of Southern California</strong>—where he was honoured as Outstanding Graduate from the School of Music—William moved to New York in 1998 to sing with the <strong>Metropolitan Opera</strong>. He has performed leading roles with New York City Opera, San Francisco Opera, and Los Angeles Opera, as well as recitals at Carnegie Hall, Japan's NHK television, and festivals across Canada, Europe, and Asia.
+          </p>
+          <p>
+            A dedicated champion of new music, he co-founded <strong>New Music New York</strong> and Vancouver's <strong>Erato Ensemble</strong>, working closely with mentors Sir Michael Tippett and Marga Richter. His cantata <em>The Virtues</em> was nominated for the <strong>2005 Pulitzer Prize in Music</strong>. Beyond the concert hall, he fronts the Vancouver roots-rock band <strong>Horse Opera</strong>, bringing decades of rock, jazz, soul, and country artistry to every performance.
+          </p>
+
+          <div class="endorsement-card glass-card">
+            <p class="endorsement-quote">
+              “Upon reflection, I find that it was the only perfect performance of any of my pieces that I ever heard! And I mean perfect in every way.”
+            </p>
+            <p class="endorsement-author">— MARGA RICHTER, COMPOSER (ON WILLIAM'S PERFORMANCE OF <em>SARAH, DO NOT MOURN ME DEAD</em>)</p>
+          </div>
+        </div>
+
+        <div class="artist-visuals reveal">
+          <div class="portrait-stack">
+            <figure class="portrait-card portrait-main tilt-3d" data-parallax="0.06">
+              <div class="glare-layer"></div>
+              <img src="images/will-opera.jpg" alt="William George performing opera in tuxedo tailcoat at a grand piano" />
+              <figcaption>Opera &amp; Recital Stage · Lyric Tenor</figcaption>
+            </figure>
+            <figure class="portrait-card portrait-accent tilt-3d" data-parallax="-0.09">
+              <div class="glare-layer"></div>
+              <img src="images/will-casual.jpg" alt="William George singing live into a microphone with Horse Opera" />
+              <figcaption>Horse Opera · Frontman</figcaption>
+            </figure>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-item glass-card">
+              <span class="stat-num">4+</span>
+              <span class="stat-label">Major Opera Houses (Met, NYCO, SF, LA)</span>
+            </div>
+            <div class="stat-item glass-card">
+              <span class="stat-num">2005</span>
+              <span class="stat-label">Pulitzer Prize Nominee (<em>The Virtues</em>)</span>
+            </div>
+            <div class="stat-item glass-card">
+              <span class="stat-num">30+</span>
+              <span class="stat-label">Original Vocal &amp; Chamber Works</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Vocal Instruction Studio -->
+  <section class="section studio-section" id="studio">
+    <div class="container">
+      <div class="studio-grid">
+        <div class="studio-media reveal">
+          <div class="studio-frame tilt-3d">
+            <div class="glare-layer"></div>
+            <img src="images/will-piano.jpg" alt="William George at the grand piano in his vocal studio" />
+            <div class="studio-badge">
+              <span class="badge-dot"></span>
+              ACCEPTING STUDENTS · BEGINNERS TO PROS
+            </div>
+          </div>
+        </div>
+
+        <div class="studio-content reveal">
+          <p class="eyebrow">VOICE INSTRUCTION · DEEP COVE &amp; VSO SCHOOL OF MUSIC</p>
+          <h2 class="section-title">Classical Foundation.<br />Your Authentic Style.</h2>
+          <p class="lead-para">
+            Whether you sing pop, rock, musical theatre, jazz, or classical repertoire, William teaches healthy, sustainable vocal production that frees your range without ever erasing your personal sound.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar-card glass-card tilt-3d">
+              <div class="glare-layer"></div>
+              <span class="pillar-idx">01</span>
+              <h3>Healthy Vocal Technique</h3>
+              <p>Breath support, resonance, and effortless registration bridging classical mastery and contemporary styles.</p>
+            </div>
+            <div class="pillar-card glass-card tilt-3d">
+              <div class="glare-layer"></div>
+              <span class="pillar-idx">02</span>
+              <h3>Mic vs. Acoustic Stage</h3>
+              <p>Real-world coaching on the difference between amplified studio/club singing and unamplified hall projection.</p>
+            </div>
+            <div class="pillar-card glass-card tilt-3d">
+              <div class="glare-layer"></div>
+              <span class="pillar-idx">03</span>
+              <h3>Musicianship &amp; Ear</h3>
+              <p>Develop confident sight-reading, tight vocal harmonies, and natural phrasing &amp; improvisation.</p>
+            </div>
+            <div class="pillar-card glass-card tilt-3d">
+              <div class="glare-layer"></div>
+              <span class="pillar-idx">04</span>
+              <h3>Two Vancouver Locations</h3>
+              <p>Private sessions at his tranquil <strong>Deep Cove</strong> home studio or at the <strong>VSO School of Music</strong>.</p>
+            </div>
+          </div>
+
+          <div class="studio-cta-row">
+            <a href="#contact" class="btn btn-gold">Inquire About Lesson Rates</a>
+            <a href="https://vsoschoolofmusic.ca/" target="_blank" rel="noopener" class="btn btn-outline">VSO School of Music ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Discography & Listening Room -->
+  <section class="section discography-section" id="discography">
+    <div class="container">
+      <div class="section-header-row reveal">
+        <div>
+          <p class="eyebrow">RECORDINGS &amp; RELEASES</p>
+          <h2 class="section-title">New Releases &amp; Catalog</h2>
+        </div>
+        <div class="filter-pills" role="tablist" aria-label="Filter releases">
+          <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All Releases</button>
+          <button class="filter-pill" data-filter="classical" role="tab" aria-selected="false">Classical &amp; Chamber</button>
+          <button class="filter-pill" data-filter="rock" role="tab" aria-selected="false">Horse Opera &amp; Rock</button>
+        </div>
+      </div>
+
+      <!-- Featured New Releases Spotlight -->
+      <div class="featured-releases reveal">
+        <article class="featured-card glass-card tilt-3d" data-category="classical">
+          <div class="glare-layer"></div>
+          <div class="featured-art">
+            <img src="images/virtues-cover.jpg" alt="The Virtues album cover on Centrediscs" />
+          </div>
+          <div class="featured-info">
+            <p class="eyebrow">NEW RELEASE · CENTREDISCS · CMCCD 33823</p>
+            <h3>The Virtues</h3>
+            <p>Five chamber-vocal compositions recorded over six years across three Vancouver venues—including the Pulitzer-nominated title cantata, <em>Vigil Strange</em>, <em>Burnaby Mountain Song: Eurydice</em>, and <em>Running Into the Sea</em>.</p>
+            <div class="card-links">
+              <a href="https://linktr.ee/thevirtues" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Listen / Buy ↗</a>
+              <a href="https://williamallengeorge.com/The-Virtues-booklet-and-liner-notes.php" target="_blank" rel="noopener" class="text-link">Liner Notes ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="featured-card glass-card tilt-3d" data-category="classical">
+          <div class="glare-layer"></div>
+          <div class="featured-art">
+            <img src="images/canadiana-cover.jpg" alt="Canadiana Suite album cover" />
+          </div>
+          <div class="featured-info">
+            <p class="eyebrow">NEW RELEASE · CANADIAN FOLK SONG CYCLE</p>
+            <h3>Canadiana Suite</h3>
+            <p>A vibrant, accessible chamber cycle celebrating traditional Canadian folk songs from coast to coast, including Indigenous songs arranged for soprano, tenor, flute, violin, cello, and piano.</p>
+            <div class="card-links">
+              <a href="https://canadianasuite.hearnow.com/william-george-canadiana-suite" target="_blank" rel="noopener" class="btn btn-gold btn-sm">Listen / Buy ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Catalog 3D Sleeve Grid -->
+      <div class="album-grid" id="albumGrid">
+        <article class="album-card glass-card tilt-3d reveal" data-category="rock">
+          <div class="glare-layer"></div>
+          <div class="album-art">
+            <img src="images/horseopera-lucky13.jpg" alt="Horse Opera - Lucky 13 EP cover" />
+          </div>
+          <div class="album-meta">
+            <span class="album-type">HORSE OPERA · ROOTS-ROCK</span>
+            <h4>Lucky 13 EP</h4>
+            <p>Four brand-new recordings and three acclaimed singles from William's Vancouver roots-rock band.</p>
+            <a href="https://horseopera1.bandcamp.com/album/lucky-13" target="_blank" rel="noopener" class="text-link">Listen on Bandcamp ↗</a>
+          </div>
+        </article>
+
+        <article class="album-card glass-card tilt-3d reveal" data-category="rock">
+          <div class="glare-layer"></div>
+          <div class="album-art">
+            <img src="images/horseopera-nothin.jpg" alt="Horse Opera - Nothin' to Lose album cover" />
+          </div>
+          <div class="album-meta">
+            <span class="album-type">HORSE OPERA · DEBUT ALBUM</span>
+            <h4>Nothin' to Lose</h4>
+            <p>Horse Opera's debut full-length album blending driving guitars, warm harmonies, and narrative songwriting.</p>
+            <a href="https://horseopera1.bandcamp.com/album/nothin-to-lose" target="_blank" rel="noopener" class="text-link">Listen on Bandcamp ↗</a>
+          </div>
+        </article>
+
+        <article class="album-card glass-card tilt-3d reveal" data-category="classical">
+          <div class="glare-layer"></div>
+          <div class="album-art">
+            <img src="images/east-cover.jpg" alt="EAST with guitarist Michael Strutt album cover" />
+          </div>
+          <div class="album-meta">
+            <span class="album-type">REDSHIFT · VOICE &amp; GUITAR</span>
+            <h4>EAST (with Michael Strutt)</h4>
+            <p>Intimate contemporary art-song collaboration pairing William's lyric tenor with classical guitar.</p>
+            <a href="https://redshiftmusicsociety.bandcamp.com/album/east" target="_blank" rel="noopener" class="text-link">Listen on Bandcamp ↗</a>
+          </div>
+        </article>
+
+        <article class="album-card glass-card tilt-3d reveal" data-category="classical">
+          <div class="glare-layer"></div>
+          <div class="album-art">
+            <img src="images/dewdrops-cover.jpg" alt="Dew-drops on a Lotus Leaf album cover" />
+          </div>
+          <div class="album-meta">
+            <span class="album-type">REDSHIFT · MARGA RICHTER</span>
+            <h4>Dew-drops on a Lotus Leaf</h4>
+            <p>A luminous collection of vocal works by William's mentor, renowned American composer Marga Richter.</p>
+            <a href="https://redshiftmusicsociety.bandcamp.com/album/dew-drops-on-a-lotus-leaf" target="_blank" rel="noopener" class="text-link">Listen on Bandcamp ↗</a>
+          </div>
+        </article>
+
+        <article class="album-card glass-card tilt-3d reveal" data-category="rock">
+          <div class="glare-layer"></div>
+          <div class="album-art">
+            <img src="images/yesterdays-gone.jpg" alt="Will George - Yesterday's Gone album cover" />
+          </div>
+          <div class="album-meta">
+            <span class="album-type">SOLO · RECORDED IN NEW YORK</span>
+            <h4>Yesterday's Gone</h4>
+            <p>William's debut solo rock/pop album tracked in New York City with an all-star studio band.</p>
+            <a href="https://horseopera1.bandcamp.com/album/yesterdays-gone" target="_blank" rel="noopener" class="text-link">Listen on Bandcamp ↗</a>
+          </div>
+        </article>
+
+        <article class="album-card glass-card tilt-3d reveal" data-category="classical">
+          <div class="glare-layer"></div>
+          <div class="album-art">
+            <img src="images/babylon-cover.jpg" alt="Babylon album cover" />
+          </div>
+          <div class="album-meta">
+            <span class="album-type">ART SONG · HEARNOW</span>
+            <h4>Babylon</h4>
+            <p>Expressive chamber and art-song recordings highlighting William's interpretive nuance and tonal warmth.</p>
+            <a href="https://williamgeorge.hearnow.com/" target="_blank" rel="noopener" class="text-link">Stream Now ↗</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Selected Compositions -->
+  <section class="section compositions-section" id="compositions">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">ASSOCIATE COMPOSER · CANADIAN MUSIC CENTRE</p>
+        <h2 class="section-title">Selected Works &amp; Scores</h2>
+      </div>
+
+      <div class="works-list reveal">
+        <div class="work-row">
+          <span class="work-year">2022</span>
+          <div class="work-main">
+            <h4>Green Space <span class="work-badge">One-Act Opera</span></h4>
+            <p>Soprano, mezzo-soprano, piccolo, clarinet, viola, cello &amp; piano · Libretto by Gina Leola Woolsey</p>
+          </div>
+          <div class="work-actions">
+            <a href="https://williamallengeorge.com/resources/Green%20Space%20-%20complete.pdf" target="_blank" rel="noopener" class="text-link">Score PDF ↗</a>
+          </div>
+        </div>
+
+        <div class="work-row">
+          <span class="work-year">2016</span>
+          <div class="work-main">
+            <h4>Running Into the Sea</h4>
+            <p>Baritone (or tenor), bass flute, bass clarinet, cello &amp; piano · Text by Robert Sund</p>
+          </div>
+          <div class="work-actions">
+            <a href="https://www.youtube.com/watch?v=wMJrho4Wskk&list=PLgt9qpj0v8g82k4mlibEtTnkFUUtT1gDL&index=2" target="_blank" rel="noopener" class="text-link">Watch Video ↗</a>
+          </div>
+        </div>
+
+        <div class="work-row">
+          <span class="work-year">2015</span>
+          <div class="work-main">
+            <h4>Burnaby Mountain Song: Eurydice</h4>
+            <p>Soprano, flute, guitar, cello, piano &amp; drum · Text by Renee Sarojini Saklakar</p>
+          </div>
+          <div class="work-actions">
+            <a href="https://www.youtube.com/watch?v=12jahVaZX9E" target="_blank" rel="noopener" class="text-link">Watch Video ↗</a>
+          </div>
+        </div>
+
+        <div class="work-row">
+          <span class="work-year">2012</span>
+          <div class="work-main">
+            <h4>Vigil Strange I Kept on the Field One Night</h4>
+            <p>Tenor, violin &amp; piano · Text by Walt Whitman · Premiered for New Music New York</p>
+          </div>
+          <div class="work-actions">
+            <a href="https://www.youtube.com/watch?v=0I2GA2d1VVM" target="_blank" rel="noopener" class="text-link">Watch Erato Live ↗</a>
+            <a href="https://williamallengeorge.com/resources/Vigil%20Strange.pdf" target="_blank" rel="noopener" class="text-link">Score PDF ↗</a>
+          </div>
+        </div>
+
+        <div class="work-row">
+          <span class="work-year">2009</span>
+          <div class="work-main">
+            <h4>Ave Maria (Tango)</h4>
+            <p>Soprano, alto sax, cello &amp; piano · Available to stream below in the listening dock</p>
+          </div>
+          <div class="work-actions">
+            <button type="button" class="inline-play-btn play-track-trigger" data-track="2">▶ Play Audio</button>
+            <a href="https://williamallengeorge.com/resources/Ave%20Maria%20(Tango).pdf" target="_blank" rel="noopener" class="text-link">Score PDF ↗</a>
+          </div>
+        </div>
+
+        <div class="work-row">
+          <span class="work-year">2004</span>
+          <div class="work-main">
+            <h4>The Virtues <span class="work-badge">Pulitzer Prize Nominee</span></h4>
+            <p>Cantata for solo soprano, mezzo-soprano, tenor, violin &amp; organ · Texts by Hildegard of Bingen &amp; Richard Gleaves</p>
+          </div>
+          <div class="work-actions">
+            <a href="https://www.youtube.com/watch?v=8N_exDAK5as" target="_blank" rel="noopener" class="text-link">Watch Video ↗</a>
+            <a href="https://williamallengeorge.com/resources/The%20Virtues%20(complete).pdf" target="_blank" rel="noopener" class="text-link">Score PDF ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Contact & Studio Inquiry -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-card glass-card reveal">
+        <div class="contact-info">
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2 class="section-title">Book a Lesson, Performance or Commission</h2>
+          <p>Reach out directly for current vocal instruction rates in Deep Cove or at the VSO School of Music, concert engagements, or score inquiries.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">EMAIL</span>
+              <a href="mailto:willgeorgemusic13@gmail.com">willgeorgemusic13@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-label">PHONE</span>
+              <a href="tel:6047201792">604.720.1792</a>
+            </li>
+            <li>
+              <span class="contact-label">STUDIO</span>
+              <span>203-1500 Ostler Court, North Vancouver, BC V7G 2S2</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label for="senderName">Name</label>
+            <input type="text" id="senderName" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-row">
+            <label for="senderEmail">Email</label>
+            <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="inquiryType">Interest</label>
+            <select id="inquiryType" name="interest">
+              <option value="Voice Lessons (Deep Cove / VSO)">Voice Lessons (Deep Cove / VSO)</option>
+              <option value="Performance / Recital Booking">Performance / Recital Booking</option>
+              <option value="Composition / Score Inquiry">Composition / Score Inquiry</option>
+              <option value="Horse Opera / Press">Horse Opera / Press</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="message" rows="3" placeholder="Tell William about your vocal goals or event..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full">Send Inquiry</button>
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© William George · North Vancouver, British Columbia</p>
+      <div class="footer-links">
+        <a href="https://williamallengeorge.com/" target="_blank" rel="noopener">Original Site</a>
+        <a href="https://vsoschoolofmusic.ca/" target="_blank" rel="noopener">VSO School of Music</a>
+        <a href="https://horseopera1.bandcamp.com/" target="_blank" rel="noopener">Horse Opera Bandcamp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Glassmorphic Audio Dock -->
+  <aside class="audio-dock" id="audioDock" aria-label="William George Audio Player">
+    <button class="dock-play-btn" id="dockPlayBtn" aria-label="Play or pause audio">
+      <span id="dockPlayIcon">▶</span>
+    </button>
+    <div class="dock-info">
+      <div class="dock-title-row">
+        <span class="dock-title" id="dockTitle">Tchaikovsky — Lensky's Aria</span>
+        <span class="dock-sub" id="dockSub">1996 Metropolitan Opera Auditions</span>
+      </div>
+      <div class="dock-progress-wrap">
+        <span class="dock-time" id="dockCurrent">0:00</span>
+        <input type="range" id="dockSeek" class="dock-seek" min="0" max="100" value="0" aria-label="Seek audio" />
+        <span class="dock-time" id="dockDuration">0:00</span>
+      </div>
+    </div>
+    <div class="dock-tracks" aria-label="Select track">
+      <button class="track-chip active" data-track="0">Lensky's Aria</button>
+      <button class="track-chip" data-track="1">Il Mio Tesoro</button>
+      <button class="track-chip" data-track="2">Ave Maria</button>
+    </div>
+    <audio id="audioEl" preload="metadata"></audio>
+  </aside>
+
+  <script type="module" src="hero-webgl.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
